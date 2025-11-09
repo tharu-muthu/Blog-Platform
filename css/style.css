@@ -1,0 +1,20 @@
+.card-footer{
+    color: 50589C;
+}
+.card-title{
+    color: 53629E;
+}
+
+.navbar {
+  background-color: #D6F4ED !important; /* Medium gray */
+}
+
+.navbar-brand{
+    color: 473472;
+    font-size: xx-large;
+}
+
+.nav-link{
+    color:53629E ;
+    font-size: large;
+}
